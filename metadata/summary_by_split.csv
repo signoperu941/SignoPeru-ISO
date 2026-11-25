@@ -1,0 +1,4 @@
+﻿split,subjects,classes,samples,rgb_frames,depth_frames
+train,11,137,11671,312155,312155
+validation,3,137,2936,70315,70315
+test,3,137,3572,93809,93809

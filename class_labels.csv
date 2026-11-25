@@ -1,0 +1,138 @@
+﻿class_id,class_folder,canonical_label,spanish_gloss
+1,Aimless,Aimless,Sin rumbo
+2,Analyze,Analyze,Analiza
+3,Annoy,Annoy,Fastidiar
+4,Area,Area,Área
+5,Argue,Argue,Discutir
+6,Bathroom,Bathroom,Baño
+7,Better,Better,Mejor
+8,Busy,Busy,Ocupado
+9,But,But,Pero
+10,Calm,Calm,Tranquilo
+11,Certificate,Certificate,Certificado
+12,Cheap,Cheap,Barato
+13,Complaint,Complaint,Reclamo
+14,Complete,Complete,Completo
+15,Country,Country,País
+16,Crowd,Crowd,Multitud
+17,Cunning,Cunning,Viveza
+18,Decrease,Decrease,Disminuir
+19,Degree,Degree,Título
+20,Different,Different,Diferente
+21,Difficult,Difficult,Difícil
+22,Difficult_(to_say_or_do_something),Difficult_(to_say_or_do_something),Difícil (de decir o hacer algo)
+23,Diploma,Diploma,Diploma
+24,Dirty,Dirty,Sucio
+25,Disappear,Disappear,Desaparecer
+26,District,District,Distrito
+27,Dollars,Dollars,Dólares
+28,Easy,Easy,Fácil
+29,Endure,Endure,Aguantar
+30,Enemy,Enemy,Enemigo
+31,Envy,Envy,Envidia
+32,Expensive,Expensive,Caro
+33,Extra_large_cell_phone,Extra_large_cell_phone,Celular plus (extra grande)
+34,Fail,Fail,Fracasar
+35,Fat,Fat,Gordo
+36,February,February,Febrero
+37,Fine,Fine,Multa
+38,Fit_(in_shape),Fit_(in_shape),Definido (en forma)
+39,Flee,Flee,Huir
+40,Forget,Forget,Olvidar
+41,Free,Free,Libre
+42,Fresh,Fresh,Fresco
+43,Friday,Friday,Viernes
+44,Full,Full,Lleno
+45,Give_a_little_money,Give_a_little_money,Dar poco dinero
+46,Give_a_lot_of_money,Give_a_lot_of_money,Dar mucho dinero
+47,Give_money_(large_amount),Give_money_(large_amount),Dar dinero (monto considerable)
+48,Go_to_a_place,Go_to_a_place,Ir a un lugar
+49,Godfather,Godfather,Padrino
+50,Green,Green,Verde
+51,Guided,Guided,Encaminado
+52,Gullible,Gullible,Incauto
+53,Hack,Hack,Hackear
+54,Hello,Hello,Hola
+55,High_heel_shoe_(heels),High_heel_shoe_(heels),Zapato alto (tacones)
+56,Hot,Hot,Calor
+57,Ignore_completely,Ignore_completely,Ignorar por completo
+58,Ignore_someone_a_little,Ignore_someone_a_little,Ignorar a alguien un poco
+59,Independent,Independent,Independiente
+60,January,January,Enero
+61,Jog,Jog,Trotar
+62,Knowledge,Knowledge,Conocimiento
+63,Language,Language,Lenguaje
+64,Large_cell_phone,Large_cell_phone,Celular grande
+65,Law,Law,Ley
+66,Lazy,Lazy,Vago
+67,Leader,Leader,Líder
+68,Learn_everything,Learn_everything,Aprender de todo
+69,Learn_something,Learn_something,Aprender algo
+70,Little_knowledge,Little_knowledge,Poco conocimiento
+71,Live,Live,En vivo
+72,Make_the_most_of_something,Make_the_most_of_something,Aprovechar algo
+73,Millionaire,Millionaire,Millonario
+74,Miss,Miss,Miss
+75,Monday,Monday,Lunes
+76,Muscular,Muscular,Musculoso
+77,No,No,No
+78,Patience,Patience,Paciencia
+79,Peaceful,Peaceful,En paz
+80,People,People,Gente
+81,Person,Person,Persona
+82,Place,Place,Lugar
+83,Pool,Pool,Piscina
+84,Poor,Poor,Pobre
+85,Pretend,Pretend,Fingir
+86,Progress,Progress,Progresar
+87,Province,Province,Provincia
+88,Punish,Punish,Castigar
+89,Puno,Puno,Puno
+90,Regulation,Regulation,Reglamento
+91,Rule,Rule,Norma
+92,Run,Run,Correr
+93,Save,Save,Salvar
+94,See,See,Ver
+95,Share,Share,Compartir
+96,Shave,Shave,Afeitar
+97,Shoe,Shoe,Zapato
+98,Shout,Shout,Gritar
+99,Skinny,Skinny,Flaco
+100,Small,Small,Pequeño
+101,Small_cell_phone,Small_cell_phone,Celular chico
+102,Smells_bad,Smells_bad,Huele feo
+103,Smells_good,Smells_good,Huele bien
+104,Smells_normal,Smells_normal,Huele normal
+105,Sneaker,Sneaker,Zapatilla
+106,Soles,Soles,Soles
+107,Stagnate,Stagnate,Estancarse
+108,Stressed,Stressed,Estresado
+109,Take_advantage_of_something,Take_advantage_of_something,Aprovecharse de algo
+110,Tall,Tall,Alto
+111,Teacher,Teacher,Profesor
+112,Temptation,Temptation,Tentación
+113,Thief,Thief,Ladrón
+114,Think,Think,Pensar
+115,Tongue,Tongue,Lengua
+116,Touch_someone,Touch_someone,Tocar a alguien
+117,Tourism,Tourism,Turismo
+118,Trash,Trash,Basura
+119,Type_on_a_cell_phone,Type_on_a_cell_phone,Escribir por celular
+120,Type_on_a_computer,Type_on_a_computer,Escribir a Computadora
+121,Ugly,Ugly,Feo
+122,Unlucky,Pineapple,Piña
+123,Vegetables,Vegetables,Verduras
+124,Venezuela,Venezuela,Venezuela
+125,Very_difficult,Very_difficult,Muy difícil
+126,Very_easy,Very_easy,Muy fácil
+127,Very_expensive,Very_expensive,Muy caro
+128,Very_fat,Very_fat,Muy gordo
+129,Very_poor,Very_poor,Muy pobre
+130,Very_short,Very_short,Enano
+131,Very_skinny,Very_skinny,Muy flaco
+132,Very_tall,Very_tall,Muy alto
+133,Visit,Visit,Visita
+134,Wealthy,Wealthy,Adinerado
+135,Worried_(slightly),Worried_(slightly),Preocupado (ligeramente)
+136,Write_with_a_pencil,Write_with_a_pencil,Escribir a lápiz
+137,Yellow,Yellow,Amarillo

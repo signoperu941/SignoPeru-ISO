@@ -1,0 +1,6 @@
+# Direct requirements, NOT a recovered historical conda/pip lock file.
+# Reported processing Python: 3.10.19. Let pip resolve compatible transitives.
+mediapipe==0.10.21
+ultralytics==8.3.227
+opencv-contrib-python==4.11.0.86
+numpy

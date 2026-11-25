@@ -1,0 +1,3 @@
+﻿relative_path,notes
+SUBJECT_2/Analyze/sample_2,rgb_depth_frame_ids_differ;pair_modalities_by_common_ids
+SUBJECT_15/Tongue/sample_3,known_incorrect_class_assignment;exclude_from_labeled_experiments

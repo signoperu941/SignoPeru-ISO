@@ -1,0 +1,5 @@
+# Native Azure Kinect Sensor SDK AND Body Tracking SDK are required separately.
+# Python version reported by authors for capture: 3.10.13.
+pykinect-azure==0.0.4
+opencv-python==4.12.0.88
+Pillow

@@ -1,0 +1,26 @@
+﻿{
+  "generated_utc": "2026-11-25T15:51:59.347934+00:00",
+  "samples": 18179,
+  "subjects": 17,
+  "classes": 137,
+  "rgb_frames": 476279,
+  "depth_frames": 476279,
+  "split_samples": {
+    "train": 11671,
+    "validation": 2936,
+    "test": 3572,
+    "unassigned": 0
+  },
+  "expected_published_samples": 18179,
+  "expected_published_split_samples": {
+    "train": 11671,
+    "validation": 2936,
+    "test": 3572
+  },
+  "matches_published_sample_counts": true,
+  "known_wrong_label_samples_retained": 1,
+  "samples_with_issues": 2,
+  "ignored_non_sample_directories": 0,
+  "frame_count_definition": "Number of RGB image files; images are not decoded or validated",
+  "exclusion_policy": "All stored sample folders retained, including flagged known-label issues"
+}
